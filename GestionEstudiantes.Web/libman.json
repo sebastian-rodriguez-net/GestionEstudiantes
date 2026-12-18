@@ -1,0 +1,22 @@
+{
+  "version": "3.0",
+  "defaultProvider": "cdnjs",
+  "libraries": [
+    {
+      "library": "sweetalert2@11.26.28",
+      "destination": "Scripts/sweetalert2/",
+      "files": [
+        "sweetalert2.all.min.js"
+      ]
+    },
+    {
+      "library": "bootstrap-icons@1.13.2",
+      "destination": "Content/bootstrap-icons/",
+      "files": [
+        "font/bootstrap-icons.min.css",
+        "font/fonts/bootstrap-icons.woff",
+        "font/fonts/bootstrap-icons.woff2"
+      ]
+    }
+  ]
+}

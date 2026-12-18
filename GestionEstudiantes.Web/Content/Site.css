@@ -1,0 +1,31 @@
+﻿body {
+    background-color: #f3f5fa
+}
+
+.body-content {
+    margin-top: 24px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.card {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.encabezado {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #dbe4ff;
+    color: #1e3a8a;
+    font-weight: 600;
+}

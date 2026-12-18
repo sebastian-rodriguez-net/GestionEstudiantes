@@ -66,7 +66,7 @@ El servidor responde con 200 (correcto), 400 (datos inválidos), 404 (no existe)
 
 ## Supuestos
 
-- Las notas van de 0 a 10, con máximo dos decimales.
+- Las notas van de 0 a 10 y se guardan con dos decimales.
 - El periodo tiene el formato año-número, por ejemplo `2026-1` (del 1 al 4).
 - La edad va de 3 a 100 años y el sexo es F, M u O.
 - No se pidió inicio de sesión, por eso la aplicación no lo tiene.

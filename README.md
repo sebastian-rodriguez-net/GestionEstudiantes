@@ -91,5 +91,3 @@ Las capturas están en la carpeta `evidencias`. Cuando un caso tiene varias, el 
 | Eliminar un estudiante con calificaciones | Pide confirmación y no se permite | [1](evidencias/13-estudiante-eliminar-confirmacion.png), [2](evidencias/14-estudiante-eliminar-con-notas-error.png) |
 | Botón "Notas desde 5" | Lista con datos del estudiante, materia, periodo y nota | [1](evidencias/08-notas-desde-5-aplicacion.png) |
 | Procedimiento `SP_Estudiante_ConNotaMinima` en SQL Server | Mismas filas que el botón de la aplicación | [1](evidencias/09-notas-desde-5-sql.png) |
-| Repetir el documento de un estudiante | Se rechaza | Sin captura |
-| Segunda nota en la misma materia y periodo | Se rechaza | Sin captura |

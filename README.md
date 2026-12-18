@@ -45,7 +45,7 @@ Los paquetes NuGet se restauran al compilar. Bootstrap Icons y SweetAlert2 se in
 - `Datos`: llamadas a los procedimientos almacenados con ADO.NET.
 - `Models`: clases y reglas de validación.
 - `Views` y `Scripts/app`: pantallas y JavaScript.
-- `database`: scripts y modelo de datos (`modelo-de-datos.md`).
+- `database`: scripts y [modelo de datos](database/modelo-de-datos.md).
 
 ## Decisiones técnicas
 
@@ -73,7 +73,7 @@ El servidor responde con 200 (correcto), 400 (datos inválidos), 404 (no existe)
 
 ## Pruebas
 
-Las capturas están en la carpeta `evidencias`. Cuando un caso tiene varias, el número del enlace sigue el orden del escenario.
+Las capturas están en la carpeta `evidencias`.
 
 | Caso | Resultado esperado | Evidencia |
 |---|---|---|
